@@ -1880,7 +1880,7 @@ function showReport(){
   m.setAttribute('role','dialog'); m.setAttribute('aria-modal','true');
   m.innerHTML = `
     <div class="modal-head">
-      <div class="verdict-line">${u.shiftReport(S.name)}</div>
+      <div class="verdict-line">${u.shiftReport(escapeHtml(S.name))}</div>
       <div class="rank">${grade}</div>
     </div>
     <div class="modal-body">
